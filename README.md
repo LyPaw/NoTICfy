@@ -1,2 +1,10 @@
 # NoTICfy
-App web para Desarrollo de Interfaces sobre un gestor de incidencias TIC de un centro educativo
+
+Autor : Manuel Fuentes Cruz
+
+
+# Instrucciones de Arranque
+
+cd frontend/noticfy
+npm install
+npm run dev
